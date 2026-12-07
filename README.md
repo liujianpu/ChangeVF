@@ -12,6 +12,10 @@ Infrared and visible cameras can record different changes in the same scene. Ill
 
 ## 💡 Method
 
+<img src="assets/motivation.png" alt="ChangeVF motivation: divergent source changes, temporal change integration, and source-supported regulation" width="600">
+
+**Fig. 2. Content and its temporal changes.** ChangeVF combines each source’s content with its coarse and detail changes, then regulates the temporal response of the fused video.
+
 **Temporal change integration (TCI)** combines current features with adjacent changes at coarse and detail scales. Gated coarse change aggregation captures broad appearance variations. Signed detail response attention uses the direction of fine-scale changes to refine local structures. During training, **source-supported regulation (SSR)** uses both modalities to define a set of admissible fused changes in the velocity–acceleration space.
 
 <details>
@@ -20,6 +24,10 @@ Infrared and visible cameras can record different changes in the same scene. Ill
 [ChangeVF architecture (Fig. 3)](paper/figures/ssrvf-method-overview.pdf)
 
 </details>
+
+<img src="assets/source-supported-regulation.png" alt="Source-supported regulation replaces separate temporal targets with a shared response set" width="600">
+
+**Fig. 4. From separate targets to a shared response set.** Responses outside the source-supported set receive a penalty based on their distance to the nearest point in the set.
 
 ## 📊 Results
 

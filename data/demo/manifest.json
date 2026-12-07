@@ -1,0 +1,119 @@
+{
+  "figure": 5,
+  "seed": 2027,
+  "checkpoint_sha256": "acc2cb38142b6a6e759cfc0d41df9b45af93b8078e5e482d79a30467dd8f4dd9",
+  "cases": [
+    {
+      "dataset": "HDO",
+      "scene": "f",
+      "ir": [
+        "HDO/f/infrared/f233.jpg",
+        "HDO/f/infrared/f234.jpg",
+        "HDO/f/infrared/f235.jpg",
+        "HDO/f/infrared/f236.jpg"
+      ],
+      "visible": [
+        "HDO/f/visible/f233.jpg",
+        "HDO/f/visible/f234.jpg",
+        "HDO/f/visible/f235.jpg",
+        "HDO/f/visible/f236.jpg"
+      ],
+      "targets": [
+        {
+          "index": 1,
+          "label": "f234",
+          "reference": "HDO/f/reference/f234.png"
+        },
+        {
+          "index": 2,
+          "label": "f235",
+          "reference": "HDO/f/reference/f235.png"
+        }
+      ]
+    },
+    {
+      "dataset": "VTMOT",
+      "scene": "photo-0310-28",
+      "ir": [
+        "VTMOT/photo-0310-28/infrared/001027.jpg",
+        "VTMOT/photo-0310-28/infrared/001028.jpg",
+        "VTMOT/photo-0310-28/infrared/001029.jpg",
+        "VTMOT/photo-0310-28/infrared/001030.jpg"
+      ],
+      "visible": [
+        "VTMOT/photo-0310-28/visible/001027.jpg",
+        "VTMOT/photo-0310-28/visible/001028.jpg",
+        "VTMOT/photo-0310-28/visible/001029.jpg",
+        "VTMOT/photo-0310-28/visible/001030.jpg"
+      ],
+      "targets": [
+        {
+          "index": 1,
+          "label": "001028",
+          "reference": "VTMOT/photo-0310-28/reference/001028.png"
+        },
+        {
+          "index": 2,
+          "label": "001029",
+          "reference": "VTMOT/photo-0310-28/reference/001029.png"
+        }
+      ]
+    },
+    {
+      "dataset": "M3SVD",
+      "scene": "1207_1739",
+      "ir": [
+        "M3SVD/1207_1739/infrared/48_945.png",
+        "M3SVD/1207_1739/infrared/49_007.png",
+        "M3SVD/1207_1739/infrared/49_071.png",
+        "M3SVD/1207_1739/infrared/49_164.png"
+      ],
+      "visible": [
+        "M3SVD/1207_1739/visible/48_945.png",
+        "M3SVD/1207_1739/visible/49_007.png",
+        "M3SVD/1207_1739/visible/49_071.png",
+        "M3SVD/1207_1739/visible/49_164.png"
+      ],
+      "targets": [
+        {
+          "index": 1,
+          "label": "49_007",
+          "reference": "M3SVD/1207_1739/reference/49_007.png"
+        },
+        {
+          "index": 2,
+          "label": "49_071",
+          "reference": "M3SVD/1207_1739/reference/49_071.png"
+        }
+      ]
+    },
+    {
+      "dataset": "NOT-156",
+      "scene": "corridor1",
+      "ir": [
+        "NOT-156/corridor1/infrared/000662t.jpg",
+        "NOT-156/corridor1/infrared/000663t.jpg",
+        "NOT-156/corridor1/infrared/000664t.jpg",
+        "NOT-156/corridor1/infrared/000665t.jpg"
+      ],
+      "visible": [
+        "NOT-156/corridor1/visible/000662ll.jpg",
+        "NOT-156/corridor1/visible/000663ll.jpg",
+        "NOT-156/corridor1/visible/000664ll.jpg",
+        "NOT-156/corridor1/visible/000665ll.jpg"
+      ],
+      "targets": [
+        {
+          "index": 1,
+          "label": "000663",
+          "reference": "NOT-156/corridor1/reference/000663t.png"
+        },
+        {
+          "index": 2,
+          "label": "000664",
+          "reference": "NOT-156/corridor1/reference/000664t.png"
+        }
+      ]
+    }
+  ]
+}

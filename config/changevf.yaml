@@ -1,0 +1,59 @@
+run_name: ChangeVF
+seed: 2027
+train:
+  dataset: VTMOT
+  iterations: 20000
+  batch_size: 4
+  effective_batch_size: 32
+  num_workers: 8
+  crop_hw:
+  - 128
+  - 128
+  lr_flip_p: 0
+  learning_rate: 0.0001
+  warmup_steps: 200
+  final_lr_ratio: 0.01
+  max_grad_norm: 1.0
+  log_every: 100
+  save_every: 50
+  backup_every: 500
+model:
+  dim: 32
+  num_blocks: 4
+  head: 8
+  ffn_expansion_factor: 2
+  bias: false
+  LayerNorm_type: WithBias
+  tci:
+    num_heads: 4
+    gaussian_kernel_size: 5
+    gaussian_sigma: 1.0
+    window_size: 16
+    block_size:
+    - 8
+    - 8
+    grid_size:
+    - 4
+    - 4
+    dropout: 0.0
+loss:
+  coef:
+  - 1
+  - 5
+  - 0.5
+  temporal_weight: 10.0
+test:
+  dataset: HDO
+  num_workers: 8
+  metrics:
+  - Metric_MS2R
+  - Metric_feaCD
+  - Metric_MI
+  - Metric_MS_SSIM
+  - Metric_SCD
+  - Metric_VIF
+paths:
+  data_root: data
+  runs_root: output/runs
+  frames_root: output/frames
+  metrics_root: output/metrics

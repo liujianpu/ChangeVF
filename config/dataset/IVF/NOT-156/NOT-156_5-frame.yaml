@@ -1,0 +1,10 @@
+class_name: NOT-156_dataset # class name of the dataset
+disp_name: IVF-NOT-156 # display name of the dataset, used for logging
+# dir: IVF/NOT-156.zip
+# Absolute path backup example:
+dir: IVF/NOT-156.zip
+csv_dir: data_split/IVF/NOT-156 # csv directory
+num_frames: 5 # number of frames to sample
+frame_gap_ls: [0] # frame gap between the first and second frames
+stride: 1 # stride for sampling frames
+frame_padding: true  # if true, repeat the first and last frames for padding

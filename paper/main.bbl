@@ -1,0 +1,300 @@
+\begin{thebibliography}{39}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Aslantas and Bendes(2015)]{aslantas2015new}
+Veysel Aslantas and Emre Bendes.
+\newblock A new image quality metric for image fusion: The sum of the
+  correlations of differences.
+\newblock \emph{AEU - International Journal of Electronics and Communications},
+  69\penalty0 (12):\penalty0 1890--1896, 2015.
+
+\bibitem[Bai et~al.(2024)Bai, Zhao, Gong, and Wei]{bai2024artrackv2}
+Yifan Bai, Zeyang Zhao, Yihong Gong, and Xing Wei.
+\newblock {ARTrackV2}: Prompting autoregressive tracker where to look and how
+  to describe.
+\newblock In \emph{2024 IEEE/CVF Conference on Computer Vision and Pattern
+  Recognition (CVPR)}, pages 19048--19057. IEEE, 2024.
+
+\bibitem[Cheng et~al.(2025)Cheng, Xu, Wu, Li, Li, Tang, and
+  Kittler]{cheng2025textfusion}
+Chunyang Cheng, Tianyang Xu, Xiao-Jun Wu, Hui Li, Xi Li, Zhangyong Tang, and
+  Josef Kittler.
+\newblock {TextFusion}: Unveiling the power of textual semantics for
+  controllable image fusion.
+\newblock \emph{Information Fusion}, 117:\penalty0 102790, 2025.
+
+\bibitem[Ding et~al.(2026)Ding, Zhang, Wang, Xiao, Tian, Han, and
+  Ma]{ding2026cmvf}
+Jianfeng Ding, Hao Zhang, Zhongyuan Wang, Jinsheng Xiao, Xin Tian, Zhen Han,
+  and Jiayi Ma.
+\newblock {CMVF}: Cross-modal unregistered video fusion via spatio-temporal
+  consistency.
+\newblock \emph{Information Fusion}, 132:\penalty0 104212, 2026.
+
+\bibitem[Fan et~al.(2019)Fan, Lin, Yang, Chu, Deng, Yu, Bai, Xu, Liao, and
+  Ling]{fan2019lasot}
+Heng Fan, Liting Lin, Fan Yang, Peng Chu, Ge Deng, Sijia Yu, Hexin Bai, Yong
+  Xu, Chunyuan Liao, and Haibin Ling.
+\newblock {LaSOT}: A high-quality benchmark for large-scale single object
+  tracking.
+\newblock In \emph{2019 IEEE/CVF Conference on Computer Vision and Pattern
+  Recognition (CVPR)}, pages 5369--5378. IEEE, 2019.
+
+\bibitem[Gong et~al.(2025)Gong, Zhang, Yi, Tang, and Ma]{gong2025temcoco}
+Meiqi Gong, Hao Zhang, Xunpeng Yi, Linfeng Tang, and Jiayi Ma.
+\newblock {TemCoCo}: Temporally consistent multi-modal video fusion with
+  visual-semantic collaboration.
+\newblock In \emph{2025 IEEE/CVF International Conference on Computer Vision
+  (ICCV)}, pages 14326--14335. IEEE, 2025.
+
+\bibitem[Gonzalez and Woods(2018)]{gonzalez2018digital}
+Rafael~C. Gonzalez and Richard~E. Woods.
+\newblock \emph{Digital Image Processing}.
+\newblock Pearson, 4 edition, 2018.
+
+\bibitem[Han et~al.(2026)Han, Zheng, Su, Wei, Zhang, Suo, and
+  Zhang]{han2026seq}
+Yuqi Han, Zhihui Zheng, Weijian Su, Mingkai Wei, Liang Zhang, Jinli Suo, and
+  Qiang Zhang.
+\newblock {Seq-IF}: Sequentially consistent infrared-visible video fusion under
+  time-varying illumination for perception enhancement.
+\newblock \emph{IEEE Transactions on Circuits and Systems for Video
+  Technology}, 36\penalty0 (7):\penalty0 9765--9779, 2026.
+
+\bibitem[Huang et~al.(2021)Huang, Zhao, and Huang]{huang2019got}
+Lianghua Huang, Xin Zhao, and Kaiqi Huang.
+\newblock {GOT-10k}: A large high-diversity benchmark for generic object
+  tracking in the wild.
+\newblock \emph{IEEE Transactions on Pattern Analysis and Machine
+  Intelligence}, 43\penalty0 (5):\penalty0 1562--1577, 2021.
+
+\bibitem[Jayaraman and Grauman(2016)]{jayaraman2016slow}
+Dinesh Jayaraman and Kristen Grauman.
+\newblock Slow and steady feature analysis: higher order temporal coherence in
+  video.
+\newblock In \emph{Proceedings of the IEEE Conference on Computer Vision and
+  Pattern Recognition}, pages 3852--3861, 2016.
+
+\bibitem[Li and Wu(2019)]{li2018densefuse}
+Hui Li and Xiao-Jun Wu.
+\newblock {DenseFuse}: A fusion approach to infrared and visible images.
+\newblock \emph{IEEE Transactions on Image Processing}, 28\penalty0
+  (5):\penalty0 2614--2623, 2019.
+
+\bibitem[Li et~al.(2026)Li, Xu, Li, Chen, Jiang, and Liu]{li2026drfusion}
+Xingyuan Li, Haoyuan Xu, Shulin Li, Xiang Chen, Zhiying Jiang, and Jinyuan Liu.
+\newblock {DRFusion}: Drift-resilient temporally consistent infrared-visible
+  video fusion.
+\newblock In \emph{Proceedings of the 43rd International Conference on Machine
+  Learning}, pages 71542--71552. PMLR, 2026.
+
+\bibitem[Liu et~al.(2022)Liu, Fan, Huang, Wu, Liu, Zhong, and
+  Luo]{liu2022target}
+Jinyuan Liu, Xin Fan, Zhanbo Huang, Guanyao Wu, Risheng Liu, Wei Zhong, and
+  Zhongxuan Luo.
+\newblock Target-aware dual adversarial learning and a multi-scenario
+  multi-modality benchmark to fuse infrared and visible for object detection.
+\newblock In \emph{2022 IEEE/CVF Conference on Computer Vision and Pattern
+  Recognition (CVPR)}, pages 5792--5801. IEEE, 2022.
+
+\bibitem[Liu et~al.(2023)Liu, Liu, Wu, Ma, Liu, Zhong, Luo, and
+  Fan]{liu2023multi}
+Jinyuan Liu, Zhu Liu, Guanyao Wu, Long Ma, Risheng Liu, Wei Zhong, Zhongxuan
+  Luo, and Xin Fan.
+\newblock Multi-interactive feature learning and a full-time multi-modality
+  benchmark for image fusion and segmentation.
+\newblock In \emph{2023 IEEE/CVF International Conference on Computer Vision
+  (ICCV)}, pages 8081--8090. IEEE, 2023.
+
+\bibitem[Liu et~al.(2025)Liu, Wu, Liu, Wang, Jiang, Ma, Zhong, Fan, and
+  Liu]{liu2025ivifsurvey}
+Jinyuan Liu, Guanyao Wu, Zhu Liu, Di Wang, Zhiying Jiang, Long Ma, Wei Zhong,
+  Xin Fan, and Risheng Liu.
+\newblock Infrared and visible image fusion: From data compatibility to task
+  adaption.
+\newblock \emph{IEEE Transactions on Pattern Analysis and Machine
+  Intelligence}, 47\penalty0 (4):\penalty0 2349--2369, 2025.
+
+\bibitem[Liu et~al.(2026{\natexlab{a}})Liu, Sun, Ma, Yang, Jiang, Ma, Liu, and
+  Fan]{liu2026streaming}
+Jinyuan Liu, Ludan Sun, Tengyu Ma, Chunyan Yang, Zhiying Jiang, Long Ma,
+  Risheng Liu, and Xin Fan.
+\newblock Streaming diffusion model for fast infrared and visible video fusion.
+\newblock In \emph{Proceedings of the IEEE/CVF Conference on Computer Vision
+  and Pattern Recognition}, pages 14305--14314, 2026{\natexlab{a}}.
+
+\bibitem[Liu et~al.(2026{\natexlab{b}})Liu, Yang, Lang, Miao, and
+  Chen]{liu2026ptfuse}
+Jianpu Liu, Yang Yang, Yue Lang, Di Miao, and Mo Chen.
+\newblock {PTFuse}: Prompt-guided third-party modality exploration for
+  infrared-visible image fusion.
+\newblock \emph{IEEE Internet of Things Journal}, 13\penalty0 (17):\penalty0
+  40945--40961, 2026{\natexlab{b}}.
+
+\bibitem[Liu et~al.(2021)Liu, Lin, Cao, Hu, Wei, Zhang, Lin, and
+  Guo]{liu2021swin}
+Ze Liu, Yutong Lin, Yue Cao, Han Hu, Yixuan Wei, Zheng Zhang, Stephen Lin, and
+  Baining Guo.
+\newblock {Swin Transformer}: Hierarchical vision transformer using shifted
+  windows.
+\newblock In \emph{2021 IEEE/CVF International Conference on Computer Vision
+  (ICCV)}, pages 9992--10002. IEEE, 2021.
+
+\bibitem[Ma et~al.(2019)Ma, Yu, Liang, Li, and Jiang]{ma2019fusiongan}
+Jiayi Ma, Wei Yu, Pengwei Liang, Chang Li, and Junjun Jiang.
+\newblock {FusionGAN}: A generative adversarial network for infrared and
+  visible image fusion.
+\newblock \emph{Information Fusion}, 48:\penalty0 11--26, 2019.
+
+\bibitem[Meng et~al.(2025)Meng, Luo, Li, Jiang, and Zhang]{meng2025polaformer}
+Weikang Meng, Yadan Luo, Xin Li, Dongmei Jiang, and Zheng Zhang.
+\newblock {PolaFormer}: Polarity-aware linear attention for vision
+  transformers.
+\newblock In \emph{International Conference on Learning Representations}, pages
+  50020--50037, 2025.
+
+\bibitem[Qiu et~al.(2026)Qiu, Xiang, Wang, and Gui]{qiu2026aerialfusion}
+Junhui Qiu, Xiang Xiang, Hongyun Wang, and Jiaqi Gui.
+\newblock {AerialFusion}: Co-motion-driven unified registration and fusion on
+  multi-modal data streams from aerial view.
+\newblock In \emph{Proceedings of the AAAI Conference on Artificial
+  Intelligence}, pages 8583--8591, 2026.
+
+\bibitem[Qu et~al.(2002)Qu, Zhang, and Yan]{qu2002information}
+Guihong Qu, Dali Zhang, and Pingfan Yan.
+\newblock Information measure for performance of image fusion.
+\newblock \emph{Electronics Letters}, 38\penalty0 (7):\penalty0 313--315, 2002.
+
+\bibitem[Sheikh and Bovik(2006)]{sheikh2006image}
+Hamid~R Sheikh and Alan~C Bovik.
+\newblock Image information and visual quality.
+\newblock \emph{IEEE Transactions on Image Processing}, 15\penalty0
+  (2):\penalty0 430--444, 2006.
+
+\bibitem[Sun et~al.(2025)Sun, Wang, Fan, Dai, Wan, Jiang, Zhu, and
+  Zhong]{sun2025not}
+Chen Sun, Xinyu Wang, Shenghua Fan, Xiaobing Dai, Yuting Wan, Xiao Jiang,
+  Zengliang Zhu, and Yanfei Zhong.
+\newblock {NOT-156}: Night object tracking using low-light and thermal
+  infrared: From multimodal common-aperture camera to benchmark datasets.
+\newblock \emph{IEEE Transactions on Geoscience and Remote Sensing},
+  63:\penalty0 1--11, 2025.
+
+\bibitem[Tang et~al.(2026)Tang, Wang, Gong, Li, Deng, Yi, Li, Xu, Zhang, and
+  Ma]{tang2026videofusion}
+Linfeng Tang, Yeda Wang, Meiqi Gong, Zizhuo Li, Yuxin Deng, Xunpeng Yi, Chunyu
+  Li, Han Xu, Hao Zhang, and Jiayi Ma.
+\newblock {VideoFusion}: a spatio-temporal collaborative network for
+  multi-modal video fusion.
+\newblock In \emph{Proceedings of the IEEE/CVF Conference on Computer Vision
+  and Pattern Recognition}, pages 19559--19569, 2026.
+
+\bibitem[Tu et~al.(2022)Tu, Talebi, Zhang, Yang, Milanfar, Bovik, and
+  Li]{tu2022maxim}
+Zhengzhong Tu, Hossein Talebi, Han Zhang, Feng Yang, Peyman Milanfar, Alan
+  Bovik, and Yinxiao Li.
+\newblock {MAXIM}: Multi-axis {MLP} for image processing.
+\newblock In \emph{2022 IEEE/CVF Conference on Computer Vision and Pattern
+  Recognition (CVPR)}, pages 5759--5770. IEEE, 2022.
+
+\bibitem[Wang et~al.(2003)Wang, Simoncelli, and Bovik]{wang2003multiscale}
+Zhou Wang, Eero~P Simoncelli, and Alan~C Bovik.
+\newblock Multiscale structural similarity for image quality assessment.
+\newblock In \emph{Proceedings of the Thirty-Seventh Asilomar Conference on
+  Signals, Systems and Computers}, pages 1398--1402. IEEE, 2003.
+
+\bibitem[Wang et~al.(2004)Wang, Bovik, Sheikh, and Simoncelli]{wang2004image}
+Zhou Wang, Alan~C Bovik, Hamid~R Sheikh, and Eero~P Simoncelli.
+\newblock Image quality assessment: from error visibility to structural
+  similarity.
+\newblock \emph{IEEE Transactions on Image Processing}, 13\penalty0
+  (4):\penalty0 600--612, 2004.
+
+\bibitem[Wu et~al.(2013)Wu, Lim, and Yang]{wu2013online}
+Yi Wu, Jongwoo Lim, and Ming-Hsuan Yang.
+\newblock Online object tracking: A benchmark.
+\newblock In \emph{Proceedings of the IEEE Conference on Computer Vision and
+  Pattern Recognition}, pages 2411--2418, 2013.
+
+\bibitem[Xie et~al.(2024)Xie, Sang, Zhang, Yang, Zhao, and Zhong]{xie2024rcvs}
+Housheng Xie, Meng Sang, Yukuan Zhang, Yang Yang, Shan Zhao, and Jianbo Zhong.
+\newblock {RCVS}: A unified registration and fusion framework for video
+  streams.
+\newblock \emph{IEEE Transactions on Multimedia}, 26:\penalty0 11031--11043,
+  2024.
+
+\bibitem[Xu et~al.(2022)Xu, Ma, Jiang, Guo, and Ling]{xu2020u2fusion}
+Han Xu, Jiayi Ma, Junjun Jiang, Xiaojie Guo, and Haibin Ling.
+\newblock {U2Fusion}: A unified unsupervised image fusion network.
+\newblock \emph{IEEE Transactions on Pattern Analysis and Machine
+  Intelligence}, 44\penalty0 (1):\penalty0 502--518, 2022.
+
+\bibitem[Yi et~al.(2024)Yi, Xu, Zhang, Tang, and Ma]{yi2024text}
+Xunpeng Yi, Han Xu, Hao Zhang, Linfeng Tang, and Jiayi Ma.
+\newblock {Text-IF}: Leveraging semantic text guidance for degradation-aware
+  and interactive image fusion.
+\newblock In \emph{2024 IEEE/CVF Conference on Computer Vision and Pattern
+  Recognition (CVPR)}, pages 27016--27025. IEEE, 2024.
+
+\bibitem[Zamir et~al.(2022)Zamir, Arora, Khan, Hayat, Khan, and
+  Yang]{zamir2022restormer}
+Syed~Waqas Zamir, Aditya Arora, Salman Khan, Munawar Hayat, Fahad~Shahbaz Khan,
+  and Ming-Hsuan Yang.
+\newblock Restormer: Efficient transformer for high-resolution image
+  restoration.
+\newblock In \emph{Proceedings of the IEEE/CVF Conference on Computer Vision
+  and Pattern Recognition}, pages 5728--5739, 2022.
+
+\bibitem[Zhang et~al.(2017)Zhang, Pintea, and Van~Gemert]{zhang2017video}
+Yichao Zhang, Silvia~L Pintea, and Jan~C Van~Gemert.
+\newblock Video acceleration magnification.
+\newblock In \emph{2017 IEEE Conference on Computer Vision and Pattern
+  Recognition (CVPR)}, pages 502--510. IEEE, 2017.
+
+\bibitem[Zhao et~al.(2026)Zhao, Song, Wu, Wang, Gabbouj, Yue, Lei, and
+  Zhou]{zhao2026uncertainty}
+Cheng Zhao, Tianyun Song, Zhiliang Wu, Tianfu Wang, Moncef Gabbouj, Guanghui
+  Yue, Baiying Lei, and Wei Zhou.
+\newblock Uncertainty-guided spatiotemporal consistency fusion network for
+  infrared-visible video fusion under extremely low-light conditions.
+\newblock \emph{IEEE Transactions on Image Processing}, 35:\penalty0
+  8894--8909, 2026.
+
+\bibitem[Zhao et~al.(2023{\natexlab{a}})Zhao, Bai, Zhang, Zhang, Xu, Lin,
+  Timofte, and Van~Gool]{zhao2023cddfuse}
+Zixiang Zhao, Haowen Bai, Jiangshe Zhang, Yulun Zhang, Shuang Xu, Zudi Lin,
+  Radu Timofte, and Luc Van~Gool.
+\newblock {CDDFuse}: Correlation-driven dual-branch feature decomposition for
+  multi-modality image fusion.
+\newblock In \emph{2023 IEEE/CVF Conference on Computer Vision and Pattern
+  Recognition (CVPR)}, pages 5906--5916. IEEE, 2023{\natexlab{a}}.
+
+\bibitem[Zhao et~al.(2023{\natexlab{b}})Zhao, Bai, Zhu, Zhang, Xu, Zhang,
+  Zhang, Meng, Timofte, and Van~Gool]{zhao2023ddfm}
+Zixiang Zhao, Haowen Bai, Yuanzhi Zhu, Jiangshe Zhang, Shuang Xu, Yulun Zhang,
+  Kai Zhang, Deyu Meng, Radu Timofte, and Luc Van~Gool.
+\newblock {DDFM}: Denoising diffusion model for multi-modality image fusion.
+\newblock In \emph{2023 IEEE/CVF International Conference on Computer Vision
+  (ICCV)}, pages 8048--8059. IEEE, 2023{\natexlab{b}}.
+
+\bibitem[Zhao et~al.(2025)Zhao, Bai, Ke, Cui, Deng, Zhang, Zhang, and
+  Schindler]{zhao2026unified}
+Zixiang Zhao, Haowen Bai, Bingxin Ke, Yukun Cui, Lilun Deng, Yulun Zhang, Kai
+  Zhang, and Konrad Schindler.
+\newblock A unified solution to video fusion: From multi-frame learning to
+  benchmarking.
+\newblock In \emph{Advances in Neural Information Processing Systems}, pages
+  128504--128535. Curran Associates, Inc., 2025.
+
+\bibitem[Zhu et~al.(2025)Zhu, Wang, Li, Tang, Gu, and Huang]{zhu2025visible}
+Yabin Zhu, Qianwu Wang, Chenglong Li, Jin Tang, Chengjie Gu, and Zhixiang
+  Huang.
+\newblock Visible--thermal multiple object tracking: Large-scale video dataset
+  and progressive fusion approach.
+\newblock \emph{Pattern Recognition}, 161:\penalty0 111330, 2025.
+
+\end{thebibliography}

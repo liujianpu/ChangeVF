@@ -18,12 +18,9 @@ Infrared and visible cameras can record different changes in the same scene. Ill
 
 **Temporal change integration (TCI)** combines current features with adjacent changes at coarse and detail scales. Gated coarse change aggregation captures broad appearance variations. Signed detail response attention uses the direction of fine-scale changes to refine local structures. During training, **source-supported regulation (SSR)** uses both modalities to define a set of admissible fused changes in the velocity–acceleration space.
 
-<details>
-<summary>Model architecture</summary>
+![ChangeVF architecture with gated coarse change aggregation and signed detail response attention](assets/method.png)
 
-[ChangeVF architecture (Fig. 3)](paper/figures/ssrvf-method-overview.pdf)
-
-</details>
+**Fig. 3. ChangeVF architecture.** GCCA aggregates coarse changes, and SDRA uses signed change affinities to refine current detail.
 
 <img src="assets/source-supported-regulation.png" alt="Source-supported regulation replaces separate temporal targets with a shared response set" width="600">
 
@@ -33,7 +30,7 @@ Infrared and visible cameras can record different changes in the same scene. Ill
 
 ### Fusion under divergent source changes
 
-[Qualitative comparison on HDO, VTMOT, M3SVD, and NOT-156 (Fig. 5)](paper/figures/qualitative-comparison.pdf)
+![Fig. 5. Qualitative comparison on HDO, VTMOT, M3SVD, and NOT-156](assets/fusion-comparison.png)
 
 The HDO example shows how ChangeVF follows a visible illumination change while retaining infrared structures. In VTMOT, ChangeVF retains the moving rider during a pronounced infrared transition. Across the evaluated methods, ChangeVF ranks in the top two for both temporal metrics and first in SCD on each of the four datasets.
 
@@ -57,7 +54,7 @@ The table lists ChangeVF's scores. Bold marks the best value among the evaluated
 
 We use the same pretrained ARTrackV2-B-256 tracker for each fusion method on the official NOT-156 test split. All scores are percentages.
 
-[Predicted and ground-truth boxes across consecutive NOT-156 frames (Fig. 7)](paper/figures/tracking-comparison.pdf)
+![Fig. 7. Predicted and ground-truth boxes across consecutive NOT-156 frames](assets/tracking-comparison.png)
 
 | Fusion method | AUC ↑ | DP@20 ↑ | NP@0.2 ↑ | SR@0.5 ↑ | SR@0.75 ↑ |
 | --- | ---: | ---: | ---: | ---: | ---: |

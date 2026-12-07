@@ -4,7 +4,7 @@ Jianpu Liu<sup>1</sup>, Yang Yang<sup>1, *</sup>, Fenglu Zhang<sup>1</sup>, Yue 
 
 <sup>1</sup> Tianjin University · <sup>2</sup> Hebei University of Technology · <sup>*</sup> Corresponding author
 
-📄 [Paper](paper/ChangeVF.pdf) · 💻 [LaTeX source](paper/main.tex) · [Weights](weight/changevf.pth) · 🎬 [Full videos](#video-comparisons) · ⚙️ [Quick start](#quick-start)
+📄 [Paper](paper/ChangeVF.pdf) · [Weights](weight/changevf.pth) · 🎬 [Full videos](#video-comparisons) · ⚙️ [Quick start](#quick-start)
 
 Infrared and visible cameras can record different changes in the same scene. Illumination can change only in the visible stream, and a thermal change can be more prominent in infrared. **ChangeVF** models these changes to retain informative transitions and preserve temporal continuity in the fused video.
 
@@ -34,21 +34,7 @@ Infrared and visible cameras can record different changes in the same scene. Ill
 
 The HDO example shows how ChangeVF follows a visible illumination change while retaining infrared structures. In VTMOT, ChangeVF retains the moving rider during a pronounced infrared transition. Across the evaluated methods, ChangeVF ranks in the top two for both temporal metrics and first in SCD on each of the four datasets.
 
-| Dataset | MS2R ↓ | feaCD ↓ | MI ↑ | MS-SSIM ↑ | SCD ↑ | VIF ↑ |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| VTMOT | **0.3492** | **1.4038** | **2.5181** | 0.7229 | **1.6075** | **0.4443** |
-| HDO | **0.2134** | 1.5448 | 2.1300 | 0.7087 | **1.5649** | 0.3331 |
-| M3SVD | **0.1299** | 1.5562 | 2.6481 | 0.6356 | **1.7350** | 0.3759 |
-| NOT-156 | 0.3632 | 1.3384 | 2.4305 | 0.7427 | **1.6399** | **0.4252** |
-
-The table lists ChangeVF's scores. Bold marks the best value among the evaluated methods on each dataset.
-
-<details>
-<summary>Full quantitative comparison from the paper</summary>
-
 ![Table 1 from the paper, with all methods and fusion metrics](assets/fusion-table.png)
-
-</details>
 
 ### Downstream object tracking
 
@@ -56,16 +42,7 @@ We use the same pretrained ARTrackV2-B-256 tracker for each fusion method on the
 
 ![Fig. 7. Predicted and ground-truth boxes across consecutive NOT-156 frames](assets/tracking-comparison.png)
 
-| Fusion method | AUC ↑ | DP@20 ↑ | NP@0.2 ↑ | SR@0.5 ↑ | SR@0.75 ↑ |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| TemCoCo | 49.53 | 59.02 | 53.67 | 57.00 | 38.73 |
-| UniVF | 58.63 | 70.62 | 66.34 | 68.89 | 53.86 |
-| CMVF | 59.03 | 71.61 | 66.35 | 69.11 | 52.48 |
-| VideoFusion | 53.93 | 66.69 | 60.70 | 62.60 | 45.87 |
-| SDMFusion | 59.69 | 72.40 | 66.90 | 70.05 | 52.35 |
-| DRFusion | 60.52 | 73.05 | 67.50 | 70.36 | 54.08 |
-| USCFNet | 49.48 | 59.88 | 54.82 | 57.45 | 39.40 |
-| **ChangeVF** | **60.57** | **73.51** | **68.46** | **71.16** | **55.17** |
+<img src="assets/tracking-table.png" alt="Table 2 from the paper: object-tracking metrics for eight methods on NOT-156" width="670">
 
 ## Video comparisons
 

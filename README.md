@@ -4,7 +4,7 @@ Jianpu Liu<sup>1</sup>, Yang Yang<sup>1, *</sup>, Fenglu Zhang<sup>1</sup>, Yue 
 
 <sup>1</sup> Tianjin University · <sup>2</sup> Hebei University of Technology · <sup>*</sup> Corresponding author
 
-📄 [Paper](paper/ChangeVF.pdf) · [Weights](weight/changevf.pth) · 🎬 [Full videos](#video-comparisons) · ⚙️ [Quick start](#quick-start)
+[Weights](weight/changevf.pth) · 🎬 [Full videos](#video-comparisons) · ⚙️ [Quick start](#quick-start)
 
 Infrared and visible cameras can record different changes in the same scene. Illumination can change only in the visible stream, and a thermal change can be more prominent in infrared. **ChangeVF** models these changes to retain informative transitions and preserve temporal continuity in the fused video.
 
